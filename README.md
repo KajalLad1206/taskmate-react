@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+# Taskmate React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Taskmate React is a React practice app for managing todo items with edit, delete, clear-all, theme switching, and localStorage persistence.
+
+## Overview
+
+The app uses Create React App and stores task data in the browser so the list remains available after refresh. It also lets you switch between multiple themes from the header.
+
+## Demo
+
+Live app: [taskmate-react-ul-kdev.netlify.app](https://taskmate-react-ul-kdev.netlify.app/)
+
+## Screenshot
+
+![Taskmate React output](op.jpeg)
+
+## Features
+
+- Add new tasks with a timestamp
+- Edit an existing task inline
+- Delete a single task
+- Clear all tasks at once
+- Save task data in `localStorage`
+- Switch between light, medium, dark, and gradient themes
 
 ## Available Scripts
 
-In the project directory, you can run:
+In the project directory, run:
 
-### `npm start`
+- `npm start` - start the development server on `http://localhost:3000`
+- `npm test` - launch the test runner
+- `npm run build` - create a production build in `build/`
+- `npm run eject` - expose the CRA build configuration
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## How It Works
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- `Header` loads the app logo and saves the selected theme in `localStorage`.
+- `AddTask` creates a new task or updates an existing one.
+- `ShowTask` lists all tasks, supports edit and delete actions, and shows the task count.
 
-### `npm test`
+## Notes
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+This project is a simple task manager practice build and is useful for learning state management, controlled inputs, and browser storage.
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
